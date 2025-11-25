@@ -1,0 +1,8 @@
+bash
+sudo
+htop
+systemd-cgtop
+tmux
+systemctl
+journalctl
+grep

@@ -1,0 +1,15 @@
+[Unit]
+Description=ModSecurity Log to Telegram
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /root/sendlog_telegram.py
+Restart=always
+User=root
+StandardOutput=null
+StandardError=null
+
+[Install]
+WantedBy=multi-user.target
+
+

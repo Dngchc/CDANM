@@ -1,0 +1,10 @@
+[Unit]
+Description=Fail2ban Telegram Notification Service
+After=network.target
+
+[Service]
+ExecStart=/usr/local/bin/fail2ban_monitor.sh
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

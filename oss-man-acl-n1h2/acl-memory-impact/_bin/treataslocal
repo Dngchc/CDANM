@@ -1,0 +1,9 @@
+bash
+sudo
+top
+htop
+ps
+pgrep
+setfacl
+getfacl
+pmap

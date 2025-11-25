@@ -1,0 +1,10 @@
+sudo
+g++
+bash
+htop
+valgrind
+massif
+ms_print
+perf
+ps
+
